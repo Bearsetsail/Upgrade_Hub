@@ -5,6 +5,7 @@
 </template>
 
 <script setup lang="ts">
+
 import { ref, onMounted, onBeforeUnmount } from "vue";
 import * as rive from "@rive-app/canvas";
 import {getAssets} from "@/utils/LocAssets.ts";
